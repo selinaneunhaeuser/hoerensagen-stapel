@@ -34,7 +34,8 @@
      "name": "tee über nacht ziehen lassen",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 95
   },
   {
    "uri": "spotify:track:336ZYcU6poBWi3s8yzRcAD",
@@ -66,7 +67,8 @@
      "name": "kopfraum füllen",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 95
   },
   {
    "uri": "spotify:track:00RLNHc2jkEjUoCUlFgPVT",
@@ -98,7 +100,8 @@
      "name": "tee über nacht ziehen lassen",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 80
   },
   {
    "uri": "spotify:track:0Qa7gFj2Bclydv5NUvbftD",
@@ -136,7 +139,8 @@
      "name": "sup",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 80
   },
   {
    "uri": "spotify:track:1TpovN9aQA5kpqNQ4RBE1S",
@@ -168,7 +172,8 @@
      "name": "sup",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 95
   },
   {
    "uri": "spotify:track:5B3qTqJSte8caqfr4qDbe0",
@@ -200,7 +205,8 @@
      "name": "sup",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 95
   },
   {
    "uri": "spotify:track:3MvzaPDXUngMTW273eBdQ9",
@@ -232,7 +238,8 @@
      "name": "kopfraum füllen",
      "level": "hoch"
     }
-   ]
+   ],
+   "dist": 33
   },
   {
    "uri": "spotify:track:01TyFEZu6mHbffsVfxgrFn",
@@ -266,7 +273,8 @@
      "name": "tee über nacht ziehen lassen",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 49
   },
   {
    "uri": "spotify:track:1oaaSrDJimABpOdCEbw2DJ",
@@ -298,7 +306,8 @@
      "name": "cache cache triphop",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 64
   },
   {
    "uri": "spotify:track:5LRxSyiIRHQD26h1mdM0Ir",
@@ -331,7 +340,8 @@
      "name": "tee über nacht ziehen lassen",
      "level": "hoch"
     }
-   ]
+   ],
+   "dist": 28
   },
   {
    "uri": "spotify:track:1cyRoWGazsa8Vr5qlDfvPP",
@@ -363,7 +373,8 @@
      "name": "kopfraum füllen",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 63
   },
   {
    "uri": "spotify:track:488E8BWYDCDrL6vunOAzPy",
@@ -396,7 +407,8 @@
      "name": "tee über nacht ziehen lassen",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 66
   },
   {
    "uri": "spotify:track:6S7o12almFeL57rbRvdY5l",
@@ -424,7 +436,8 @@
      "name": "sleeping on the cold floor on a summer night",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 49
   },
   {
    "uri": "spotify:track:5pttxADQauH42FAnTiHSh8",
@@ -456,7 +469,8 @@
      "name": "tee über nacht ziehen lassen",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 95
   },
   {
    "uri": "spotify:track:3H6C8EuyzyOtzbYJpAkZ2r",
@@ -489,7 +503,8 @@
      "name": "a person who thinks all the time has nothing to think about except thoughts",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 74
   },
   {
    "uri": "spotify:track:4je4pwE1rqrgJTfcDOPNaR",
@@ -516,7 +531,8 @@
      "name": "sleeping on the cold floor on a summer night",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 17
   },
   {
    "uri": "spotify:track:2NtqI3Ylig7bB36esIwYuE",
@@ -548,7 +564,8 @@
      "name": "kopfraum füllen",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 54
   },
   {
    "uri": "spotify:track:5WbfFTuIldjL9x7W6y5l7R",
@@ -581,7 +598,8 @@
      "name": "tee über nacht ziehen lassen",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 39
   },
   {
    "uri": "spotify:track:4lnAR9AH0WZoRUNsOgwHXd",
@@ -608,7 +626,8 @@
      "name": "sleeping on the cold floor on a summer night",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 54
   },
   {
    "uri": "spotify:track:7MRHhuY6xpdjXKJchN0win",
@@ -640,8 +659,669 @@
      "name": "sup",
      "level": "mittel"
     }
-   ]
+   ],
+   "dist": 66
+  },
+  {
+   "uri": "spotify:track:086myS9r57YsLbJpU0TgK9",
+   "name": "Why'd You Only Call Me When You're High?",
+   "artists": [
+    "Arctic Monkeys"
+   ],
+   "dur": 161123,
+   "why": "in 4 Playlists, die zu dir passen",
+   "wild": false,
+   "src": [
+    "spotify:playlist:6eyNB1jK8ZJo03XSVbCRv1",
+    "spotify:playlist:08d2ZqIaEcfSFZsytQElaJ",
+    "spotify:playlist:2q1JLhxSlgERmVONFzh91k",
+    "spotify:playlist:6rNsfhAZxWZeCHQWyliNoa"
+   ],
+   "srcName": "the neighbourhood vibes",
+   "owner": "jasmine",
+   "vibe": "night",
+   "tags": [
+    "Trip-Hop",
+    "Dark Pop"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:2oOb4rt91IChJFVv3EAMPB",
+     "name": "kopfraum füllen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "mittel"
+    }
+   ],
+   "dist": 31
+  },
+  {
+   "uri": "spotify:track:1ShRHPAiiIrh0arZbSFmx1",
+   "name": "Heavy",
+   "artists": [
+    "The Marías"
+   ],
+   "dur": 253213,
+   "why": "in 3 Playlists, die zu dir passen",
+   "wild": false,
+   "src": [
+    "spotify:playlist:1XwUDuJVSO0DGyzd6jmFWe",
+    "spotify:playlist:09yChBQchpNSpw46gnEMcz",
+    "spotify:playlist:4HvhxlNZiotueNsPgaEnmr"
+   ],
+   "srcName": "the marias vibes 🌀",
+   "owner": "hanna :)",
+   "vibe": "dream",
+   "tags": [
+    "Dream Pop",
+    "Indie"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ],
+   "dist": 21
+  },
+  {
+   "uri": "spotify:track:6INLpBxo9F5QMer04VXEnd",
+   "name": "Sexy Boy",
+   "artists": [
+    "Air"
+   ],
+   "dur": 298466,
+   "why": "in 2 Playlists, die zu dir passen",
+   "wild": false,
+   "src": [
+    "spotify:playlist:4P2XysZuNqNdyGNTlJX38U",
+    "spotify:playlist:4XTz8xjiOGAEywj4yEAkP8"
+   ],
+   "srcName": "songs like hush by the marías",
+   "owner": "desert mermaid",
+   "vibe": "dream",
+   "tags": [
+    "Dream Pop",
+    "Indie"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ],
+   "dist": 36
+  },
+  {
+   "uri": "spotify:track:1FqDtznUaWJZRhIp7CYGjh",
+   "name": "The Sea",
+   "artists": [
+    "Morcheeba"
+   ],
+   "dur": 347280,
+   "why": "in 2 Playlists, die zu dir passen",
+   "wild": false,
+   "src": [
+    "spotify:playlist:4XTz8xjiOGAEywj4yEAkP8",
+    "spotify:playlist:03Ely5txNis05c6QhpLjfU"
+   ],
+   "srcName": "zero 7, portishead, morcheeba, air, tricky, flunk, bonobo, massive attack, etc",
+   "owner": "selmavanderschuur",
+   "vibe": "lounge",
+   "tags": [
+    "Downtempo",
+    "Lounge"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:3WwUrYIIfiDQ9ITGRfsgFT",
+     "name": "cache cache triphop",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ],
+   "dist": 10
+  },
+  {
+   "uri": "spotify:track:3stWWPN41byqp8loPdy92u",
+   "name": "Master of None",
+   "artists": [
+    "Beach House"
+   ],
+   "dur": 199413,
+   "why": "in 2 Playlists, die zu dir passen",
+   "wild": false,
+   "src": [
+    "spotify:playlist:4P2XysZuNqNdyGNTlJX38U",
+    "spotify:playlist:09yChBQchpNSpw46gnEMcz"
+   ],
+   "srcName": "songs like hush by the marías",
+   "owner": "desert mermaid",
+   "vibe": "dream",
+   "tags": [
+    "Dream Pop",
+    "Indie"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ],
+   "dist": 36
+  },
+  {
+   "uri": "spotify:track:5u1P0ebpMxIVdALqIbyf0p",
+   "name": "Breath From Another",
+   "artists": [
+    "Esthero"
+   ],
+   "dur": 287493,
+   "why": "in 2 Playlists, die zu dir passen",
+   "wild": false,
+   "src": [
+    "spotify:playlist:6egQkFohvbsnSYn1dYqkAq",
+    "spotify:playlist:2KPQQpjYWvo60CFd6UaOlU"
+   ],
+   "srcName": "downtempo / triphop",
+   "owner": "cibomatto1999",
+   "vibe": "lounge",
+   "tags": [
+    "Downtempo",
+    "Lounge"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:3WwUrYIIfiDQ9ITGRfsgFT",
+     "name": "cache cache triphop",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ],
+   "dist": 46
+  },
+  {
+   "uri": "spotify:track:37y7iDayfwm3WXn5BiAoRk",
+   "name": "Dark Red",
+   "artists": [
+    "Steve Lacy"
+   ],
+   "dur": 173104,
+   "why": "aus „the neighbourhood vibes“ von jasmine – 42 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:6eyNB1jK8ZJo03XSVbCRv1"
+   ],
+   "srcName": "the neighbourhood vibes",
+   "owner": "jasmine",
+   "vibe": "night",
+   "tags": [
+    "Trip-Hop",
+    "Dark Pop"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:2oOb4rt91IChJFVv3EAMPB",
+     "name": "kopfraum füllen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "mittel"
+    }
+   ],
+   "dist": 31
+  },
+  {
+   "uri": "spotify:track:2kSb3wYSOV996xA2NSmpck",
+   "name": "Melting",
+   "artists": [
+    "Kali Uchis"
+   ],
+   "dur": 208853,
+   "why": "aus „the marias vibes 🌀“ von hanna :) – 49 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:1XwUDuJVSO0DGyzd6jmFWe"
+   ],
+   "srcName": "the marias vibes 🌀",
+   "owner": "hanna :)",
+   "vibe": "dream",
+   "tags": [
+    "Dream Pop",
+    "Indie"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ],
+   "dist": 21
+  },
+  {
+   "uri": "spotify:track:0E0DRHf5PfMeor0ZCwB3oT",
+   "name": "Otro Atardecer",
+   "artists": [
+    "Bad Bunny",
+    "The Marías"
+   ],
+   "dur": 244444,
+   "why": "aus „the marias vibes 🌀“ von hanna :) – 49 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:1XwUDuJVSO0DGyzd6jmFWe"
+   ],
+   "srcName": "the marias vibes 🌀",
+   "owner": "hanna :)",
+   "vibe": "dream",
+   "tags": [
+    "Dream Pop",
+    "Indie"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ],
+   "dist": 21
+  },
+  {
+   "uri": "spotify:track:1dNVXjJxMvu8agaXXD80Q2",
+   "name": "Kogarashi",
+   "artists": [
+    "Kikagaku Moyo"
+   ],
+   "dur": 281500,
+   "why": "aus „Songs for fans of Khruangbin“ von Outer Frequencies – 0 % Überschneidung mit dir",
+   "wild": true,
+   "src": [
+    "spotify:playlist:2odpN36epcT4NxBes0yveP"
+   ],
+   "srcName": "Songs for fans of Khruangbin",
+   "owner": "Outer Frequencies",
+   "vibe": "groove",
+   "tags": [
+    "Psych",
+    "Groove"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ],
+   "dist": 95
+  },
+  {
+   "uri": "spotify:track:1uKLHotV6L1yfnHLFH8V3c",
+   "name": "Redemption",
+   "artists": [
+    "King Towel"
+   ],
+   "dur": 220952,
+   "why": "aus „Songs for fans of Khruangbin“ von Outer Frequencies – 0 % Überschneidung mit dir",
+   "wild": true,
+   "src": [
+    "spotify:playlist:2odpN36epcT4NxBes0yveP"
+   ],
+   "srcName": "Songs for fans of Khruangbin",
+   "owner": "Outer Frequencies",
+   "vibe": "groove",
+   "tags": [
+    "Psych",
+    "Groove"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ],
+   "dist": 95
+  },
+  {
+   "uri": "spotify:track:38xEgHRR8wRyvTZ1YSZpvM",
+   "name": "Run To Your Mama",
+   "artists": [
+    "Goat"
+   ],
+   "dur": 142480,
+   "why": "aus „Songs for fans of Khruangbin“ von Outer Frequencies – 0 % Überschneidung mit dir",
+   "wild": true,
+   "src": [
+    "spotify:playlist:2odpN36epcT4NxBes0yveP"
+   ],
+   "srcName": "Songs for fans of Khruangbin",
+   "owner": "Outer Frequencies",
+   "vibe": "groove",
+   "tags": [
+    "Psych",
+    "Groove"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ],
+   "dist": 95
+  },
+  {
+   "uri": "spotify:track:2QQNiRNEuO2fajKJDAK8Lw",
+   "name": "Si Chomphu",
+   "artists": [
+    "Salin"
+   ],
+   "dur": 177096,
+   "why": "aus „Songs for fans of Khruangbin“ von Outer Frequencies – 0 % Überschneidung mit dir",
+   "wild": true,
+   "src": [
+    "spotify:playlist:2odpN36epcT4NxBes0yveP"
+   ],
+   "srcName": "Songs for fans of Khruangbin",
+   "owner": "Outer Frequencies",
+   "vibe": "groove",
+   "tags": [
+    "Psych",
+    "Groove"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ],
+   "dist": 95
+  },
+  {
+   "uri": "spotify:track:6aQybdFVvuB0V3Az3OktTw",
+   "name": "Thom Kï Kï",
+   "artists": [
+    "Yin Yin"
+   ],
+   "dur": 221282,
+   "why": "aus „Songs for fans of Khruangbin“ von Outer Frequencies – 0 % Überschneidung mit dir",
+   "wild": true,
+   "src": [
+    "spotify:playlist:2odpN36epcT4NxBes0yveP"
+   ],
+   "srcName": "Songs for fans of Khruangbin",
+   "owner": "Outer Frequencies",
+   "vibe": "groove",
+   "tags": [
+    "Psych",
+    "Groove"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ],
+   "dist": 95
+  },
+  {
+   "uri": "spotify:track:4B3X07DwS1HoviCmfkEKzC",
+   "name": "Pon Pón",
+   "artists": [
+    "Khruangbin"
+   ],
+   "dur": 178436,
+   "why": "aus „Chill Groove“ von Mike Nordby – 5 % Überschneidung mit dir",
+   "wild": true,
+   "src": [
+    "spotify:playlist:6oLzsCNByJoqoJZo0AiChe"
+   ],
+   "srcName": "Chill Groove",
+   "owner": "Mike Nordby",
+   "vibe": "groove",
+   "tags": [
+    "Psych",
+    "Groove"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ],
+   "dist": 95
+  },
+  {
+   "uri": "spotify:track:5XcDorvZjj05UPeU4NY3nu",
+   "name": "Old Graffiti",
+   "artists": [
+    "Bibio"
+   ],
+   "dur": 208853,
+   "why": "aus „Chill Groove“ von Mike Nordby – 5 % Überschneidung mit dir",
+   "wild": true,
+   "src": [
+    "spotify:playlist:6oLzsCNByJoqoJZo0AiChe"
+   ],
+   "srcName": "Chill Groove",
+   "owner": "Mike Nordby",
+   "vibe": "groove",
+   "tags": [
+    "Psych",
+    "Groove"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ],
+   "dist": 95
+  },
+  {
+   "uri": "spotify:track:2xRTlnCsKHtnCahchPso2L",
+   "name": "Dope Vhs Master",
+   "artists": [
+    "Desmond Cheese"
+   ],
+   "dur": 314400,
+   "why": "aus „Chill Groove“ von Mike Nordby – 5 % Überschneidung mit dir",
+   "wild": true,
+   "src": [
+    "spotify:playlist:6oLzsCNByJoqoJZo0AiChe"
+   ],
+   "srcName": "Chill Groove",
+   "owner": "Mike Nordby",
+   "vibe": "groove",
+   "tags": [
+    "Psych",
+    "Groove"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ],
+   "dist": 95
+  },
+  {
+   "uri": "spotify:track:7l5j3FapCyr6HxUgoAynM2",
+   "name": "Gap in the Clouds",
+   "artists": [
+    "Yellow Days"
+   ],
+   "dur": 280074,
+   "why": "aus „Chill Groove“ von Mike Nordby – 5 % Überschneidung mit dir",
+   "wild": true,
+   "src": [
+    "spotify:playlist:6oLzsCNByJoqoJZo0AiChe"
+   ],
+   "srcName": "Chill Groove",
+   "owner": "Mike Nordby",
+   "vibe": "groove",
+   "tags": [
+    "Psych",
+    "Groove"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ],
+   "dist": 95
+  },
+  {
+   "uri": "spotify:track:4dhARBZ8YLvm8oRDnCIeXr",
+   "name": "Necessary Evil",
+   "artists": [
+    "Unknown Mortal Orchestra"
+   ],
+   "dur": 317800,
+   "why": "aus „Chill Groove“ von Mike Nordby – 5 % Überschneidung mit dir",
+   "wild": true,
+   "src": [
+    "spotify:playlist:6oLzsCNByJoqoJZo0AiChe"
+   ],
+   "srcName": "Chill Groove",
+   "owner": "Mike Nordby",
+   "vibe": "groove",
+   "tags": [
+    "Psych",
+    "Groove"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ],
+   "dist": 95
   }
  ],
- "version": 1
+ "size": 20,
+ "version": 2,
+ "stackUris": [
+  "spotify:track:50Hylr3XgpE10oDIahc6Cm",
+  "spotify:track:336ZYcU6poBWi3s8yzRcAD",
+  "spotify:track:00RLNHc2jkEjUoCUlFgPVT",
+  "spotify:track:0Qa7gFj2Bclydv5NUvbftD",
+  "spotify:track:1TpovN9aQA5kpqNQ4RBE1S",
+  "spotify:track:5B3qTqJSte8caqfr4qDbe0",
+  "spotify:track:3MvzaPDXUngMTW273eBdQ9",
+  "spotify:track:01TyFEZu6mHbffsVfxgrFn",
+  "spotify:track:1oaaSrDJimABpOdCEbw2DJ",
+  "spotify:track:5LRxSyiIRHQD26h1mdM0Ir",
+  "spotify:track:1cyRoWGazsa8Vr5qlDfvPP",
+  "spotify:track:488E8BWYDCDrL6vunOAzPy",
+  "spotify:track:6S7o12almFeL57rbRvdY5l",
+  "spotify:track:5pttxADQauH42FAnTiHSh8",
+  "spotify:track:3H6C8EuyzyOtzbYJpAkZ2r",
+  "spotify:track:4je4pwE1rqrgJTfcDOPNaR",
+  "spotify:track:2NtqI3Ylig7bB36esIwYuE",
+  "spotify:track:5WbfFTuIldjL9x7W6y5l7R",
+  "spotify:track:4lnAR9AH0WZoRUNsOgwHXd",
+  "spotify:track:7MRHhuY6xpdjXKJchN0win"
+ ]
 }

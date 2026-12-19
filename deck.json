@@ -1,0 +1,647 @@
+{
+ "week": "2026-KW51",
+ "created": "2026-12-19",
+ "adventure": 50,
+ "cards": [
+  {
+   "uri": "spotify:track:50Hylr3XgpE10oDIahc6Cm",
+   "name": "Love Survive",
+   "artists": [
+    "Michael Nau"
+   ],
+   "dur": 168345,
+   "why": "Wildcard aus „Chill Groove“ von Mike Nordby",
+   "wild": true,
+   "src": [
+    "spotify:playlist:6oLzsCNByJoqoJZo0AiChe"
+   ],
+   "srcName": "Chill Groove",
+   "owner": "Mike Nordby",
+   "vibe": "warm",
+   "tags": [
+    "Soft Rock",
+    "Folk",
+    "Lo-fi"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:336ZYcU6poBWi3s8yzRcAD",
+   "name": "I Follow Rivers",
+   "artists": [
+    "Lykke Li"
+   ],
+   "dur": 228466,
+   "why": "aus „pov : night drive“ von gabi >< – 9 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:6rNsfhAZxWZeCHQWyliNoa"
+   ],
+   "srcName": "pov : night drive",
+   "owner": "gabi ><",
+   "vibe": "melan",
+   "tags": [
+    "Indie Pop",
+    "Skandi-Pop"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:2oOb4rt91IChJFVv3EAMPB",
+     "name": "kopfraum füllen",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:00RLNHc2jkEjUoCUlFgPVT",
+   "name": "welcome and goodbye",
+   "artists": [
+    "Dream, Ivory"
+   ],
+   "dur": 140643,
+   "why": "aus „songs like heavy - the marias“ von daisylewis – 20 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:09yChBQchpNSpw46gnEMcz"
+   ],
+   "srcName": "songs like heavy - the marias",
+   "owner": "daisylewis",
+   "vibe": "dream",
+   "tags": [
+    "Dream Pop",
+    "Bedroom Pop"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:0Qa7gFj2Bclydv5NUvbftD",
+   "name": "Time Is the Enemy",
+   "artists": [
+    "Quantic"
+   ],
+   "dur": 219880,
+   "why": "aus „trip hop lounge“ von anyreason – 20 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:5lo6xaCORhF3VeCjvc0hhy"
+   ],
+   "srcName": "trip hop lounge",
+   "owner": "anyreason",
+   "vibe": "lounge",
+   "tags": [
+    "Downtempo",
+    "Breakbeat",
+    "Soul-Samples"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:3WwUrYIIfiDQ9ITGRfsgFT",
+     "name": "cache cache triphop",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:1TpovN9aQA5kpqNQ4RBE1S",
+   "name": "You Read My Mind",
+   "artists": [
+    "Me and My Friends"
+   ],
+   "dur": 180774,
+   "why": "Wildcard aus „Songs for fans of Khruangbin“ von Outer Frequencies",
+   "wild": true,
+   "src": [
+    "spotify:playlist:2odpN36epcT4NxBes0yveP"
+   ],
+   "srcName": "Songs for fans of Khruangbin",
+   "owner": "Outer Frequencies",
+   "vibe": "groove",
+   "tags": [
+    "Afro-Folk",
+    "Psych"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:5B3qTqJSte8caqfr4qDbe0",
+   "name": "Left with a Gun",
+   "artists": [
+    "Skinshape"
+   ],
+   "dur": 268000,
+   "why": "Wildcard aus „Songs for fans of Khruangbin“ von Outer Frequencies",
+   "wild": true,
+   "src": [
+    "spotify:playlist:2odpN36epcT4NxBes0yveP"
+   ],
+   "srcName": "Songs for fans of Khruangbin",
+   "owner": "Outer Frequencies",
+   "vibe": "groove",
+   "tags": [
+    "Psych-Soul",
+    "Retro-Funk"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:3MvzaPDXUngMTW273eBdQ9",
+   "name": "Blurred",
+   "artists": [
+    "Kiasmos"
+   ],
+   "dur": 305546,
+   "why": "aus „Nils Frahm/Olafur Arnalds/Kiasmos/Janus Rasmussen“ von Martin Gt – 53 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:0S0RKvh8T6IXJNwMHuK8sz"
+   ],
+   "srcName": "Nils Frahm/Olafur Arnalds/Kiasmos/Janus Rasmussen",
+   "owner": "Martin Gt",
+   "vibe": "still",
+   "tags": [
+    "Minimal Electronic",
+    "Neoklassik"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6agCFDPcROSYurtfoGH6ri",
+     "name": "a person who thinks all the time has nothing to think about except thoughts",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:2oOb4rt91IChJFVv3EAMPB",
+     "name": "kopfraum füllen",
+     "level": "hoch"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:01TyFEZu6mHbffsVfxgrFn",
+   "name": "Show Me How (Album V)",
+   "artists": [
+    "Men I Trust"
+   ],
+   "dur": 215110,
+   "why": "in 2 Playlists, die zu dir passen",
+   "wild": false,
+   "src": [
+    "spotify:playlist:6eyNB1jK8ZJo03XSVbCRv1",
+    "spotify:playlist:1XwUDuJVSO0DGyzd6jmFWe"
+   ],
+   "srcName": "the neighbourhood vibes",
+   "owner": "jasmine",
+   "vibe": "dream",
+   "tags": [
+    "Dream Pop",
+    "Indie Pop",
+    "Lo-fi"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:1oaaSrDJimABpOdCEbw2DJ",
+   "name": "No Ordinary Love",
+   "artists": [
+    "Sade"
+   ],
+   "dur": 440466,
+   "why": "aus „downtempo / triphop“ von cibomatto1999 – 31 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:6egQkFohvbsnSYn1dYqkAq"
+   ],
+   "srcName": "downtempo / triphop",
+   "owner": "cibomatto1999",
+   "vibe": "lounge",
+   "tags": [
+    "Soul",
+    "Quiet Storm"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:3WwUrYIIfiDQ9ITGRfsgFT",
+     "name": "cache cache triphop",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:5LRxSyiIRHQD26h1mdM0Ir",
+   "name": "My Friend",
+   "artists": [
+    "Groove Armada"
+   ],
+   "dur": 300266,
+   "why": "in 2 Playlists, die zu dir passen",
+   "wild": false,
+   "src": [
+    "spotify:playlist:4XTz8xjiOGAEywj4yEAkP8",
+    "spotify:playlist:03Ely5txNis05c6QhpLjfU"
+   ],
+   "srcName": "zero 7, portishead, morcheeba, air, tricky, flunk, bonobo, massive attack, etc",
+   "owner": "selmavanderschuur",
+   "vibe": "lounge",
+   "tags": [
+    "Downtempo",
+    "Chill-out"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:3WwUrYIIfiDQ9ITGRfsgFT",
+     "name": "cache cache triphop",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "hoch"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:1cyRoWGazsa8Vr5qlDfvPP",
+   "name": "Sodus",
+   "artists": [
+    "Cemeteries"
+   ],
+   "dur": 398851,
+   "why": "aus „heavy by the marías vibes“ von yagmr ୨୧ – 32 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:4HvhxlNZiotueNsPgaEnmr"
+   ],
+   "srcName": "heavy by the marías vibes",
+   "owner": "yagmr ୨୧",
+   "vibe": "dream",
+   "tags": [
+    "Dream Pop",
+    "Shoegaze"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:2oOb4rt91IChJFVv3EAMPB",
+     "name": "kopfraum füllen",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:488E8BWYDCDrL6vunOAzPy",
+   "name": "Lebanese Blonde",
+   "artists": [
+    "Thievery Corporation"
+   ],
+   "dur": 290826,
+   "why": "aus „Ultimate Triphop - Morcheeba, Massive Attack, Portishead + more“ von Ethan Shvartzman – 30 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:03Ely5txNis05c6QhpLjfU"
+   ],
+   "srcName": "Ultimate Triphop - Morcheeba, Massive Attack, Portishead + more",
+   "owner": "Ethan Shvartzman",
+   "vibe": "night",
+   "tags": [
+    "Trip-Hop",
+    "Lounge",
+    "Sitar"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:3WwUrYIIfiDQ9ITGRfsgFT",
+     "name": "cache cache triphop",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:6S7o12almFeL57rbRvdY5l",
+   "name": "Vas",
+   "artists": [
+    "jagger finn"
+   ],
+   "dur": 90323,
+   "why": "in 2 Playlists, die zu dir passen",
+   "wild": false,
+   "src": [
+    "spotify:playlist:6eyNB1jK8ZJo03XSVbCRv1",
+    "spotify:playlist:1XwUDuJVSO0DGyzd6jmFWe"
+   ],
+   "srcName": "the neighbourhood vibes",
+   "owner": "jasmine",
+   "vibe": "melan",
+   "tags": [
+    "Indie",
+    "Lo-fi"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:5pttxADQauH42FAnTiHSh8",
+   "name": "Sahara Cowboy",
+   "artists": [
+    "Arc De Soleil"
+   ],
+   "dur": 184158,
+   "why": "Wildcard aus „Chill Groove“ von Mike Nordby",
+   "wild": true,
+   "src": [
+    "spotify:playlist:6oLzsCNByJoqoJZo0AiChe"
+   ],
+   "srcName": "Chill Groove",
+   "owner": "Mike Nordby",
+   "vibe": "groove",
+   "tags": [
+    "Desert Psych",
+    "Instrumental"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:3H6C8EuyzyOtzbYJpAkZ2r",
+   "name": "Seeya Later",
+   "artists": [
+    "Boards of Canada"
+   ],
+   "dur": 273360,
+   "why": "aus „underground trip hop“ von shy – 24 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:2KPQQpjYWvo60CFd6UaOlU"
+   ],
+   "srcName": "underground trip hop",
+   "owner": "shy",
+   "vibe": "still",
+   "tags": [
+    "Ambient",
+    "IDM",
+    "Downtempo"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:2oOb4rt91IChJFVv3EAMPB",
+     "name": "kopfraum füllen",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:6agCFDPcROSYurtfoGH6ri",
+     "name": "a person who thinks all the time has nothing to think about except thoughts",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:4je4pwE1rqrgJTfcDOPNaR",
+   "name": "Meddle About",
+   "artists": [
+    "Chase Atlantic"
+   ],
+   "dur": 204190,
+   "why": "aus „Artic Monkeys x Chase Atlantic x The neighborhood“ von Izzy – 65 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:2q1JLhxSlgERmVONFzh91k"
+   ],
+   "srcName": "Artic Monkeys x Chase Atlantic x The neighborhood",
+   "owner": "Izzy",
+   "vibe": "night",
+   "tags": [
+    "Alt-Pop",
+    "Dark R&B"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:2NtqI3Ylig7bB36esIwYuE",
+   "name": "Sutphin Boulevard",
+   "artists": [
+    "Blood Orange"
+   ],
+   "dur": 214040,
+   "why": "aus „songs like hush by the marías“ von desert mermaid – 38 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:4P2XysZuNqNdyGNTlJX38U"
+   ],
+   "srcName": "songs like hush by the marías",
+   "owner": "desert mermaid",
+   "vibe": "night",
+   "tags": [
+    "Indie R&B",
+    "Art Pop"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:2oOb4rt91IChJFVv3EAMPB",
+     "name": "kopfraum füllen",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:5WbfFTuIldjL9x7W6y5l7R",
+   "name": "Kingston",
+   "artists": [
+    "Faye Webster"
+   ],
+   "dur": 202653,
+   "why": "in 2 Playlists, die zu dir passen",
+   "wild": false,
+   "src": [
+    "spotify:playlist:1XwUDuJVSO0DGyzd6jmFWe",
+    "spotify:playlist:09yChBQchpNSpw46gnEMcz"
+   ],
+   "srcName": "the marias vibes 🌀",
+   "owner": "hanna :)",
+   "vibe": "warm",
+   "tags": [
+    "Indie Folk",
+    "Soft Pop"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "mittel"
+    },
+    {
+     "uri": "spotify:playlist:5gFGdxy7Mw5JNSDDr6ydGi",
+     "name": "tee über nacht ziehen lassen",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:4lnAR9AH0WZoRUNsOgwHXd",
+   "name": "Fire of Love",
+   "artists": [
+    "Jesse Jo Stark"
+   ],
+   "dur": 280497,
+   "why": "aus „songs like hush by the marías“ von desert mermaid – 38 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:4P2XysZuNqNdyGNTlJX38U"
+   ],
+   "srcName": "songs like hush by the marías",
+   "owner": "desert mermaid",
+   "vibe": "night",
+   "tags": [
+    "Dark Indie",
+    "Retro Rock"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:6sJkl3SINqlczPG5EKnC4Y",
+     "name": "sleeping on the cold floor on a summer night",
+     "level": "mittel"
+    }
+   ]
+  },
+  {
+   "uri": "spotify:track:7MRHhuY6xpdjXKJchN0win",
+   "name": "Resonance",
+   "artists": [
+    "Home"
+   ],
+   "dur": 212880,
+   "why": "aus „pov night drive“ von pensar madruga – 30 % Überschneidung mit dir",
+   "wild": false,
+   "src": [
+    "spotify:playlist:08d2ZqIaEcfSFZsytQElaJ"
+   ],
+   "srcName": "pov night drive",
+   "owner": "pensar madruga",
+   "vibe": "night",
+   "tags": [
+    "Synthwave",
+    "Chillwave"
+   ],
+   "fits": [
+    {
+     "uri": "spotify:playlist:2oOb4rt91IChJFVv3EAMPB",
+     "name": "kopfraum füllen",
+     "level": "hoch"
+    },
+    {
+     "uri": "spotify:playlist:5roS2VB20xIEDJHMZwF5nj",
+     "name": "sup",
+     "level": "mittel"
+    }
+   ]
+  }
+ ],
+ "version": 1
+}

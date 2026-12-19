@@ -504,7 +504,8 @@
      "level": "mittel"
     }
    ],
-   "dist": 74
+   "dist": 12,
+   "knownArtist": true
   },
   {
    "uri": "spotify:track:4je4pwE1rqrgJTfcDOPNaR",
@@ -696,7 +697,8 @@
      "level": "mittel"
     }
    ],
-   "dist": 31
+   "dist": 12,
+   "knownArtist": true
   },
   {
    "uri": "spotify:track:1ShRHPAiiIrh0arZbSFmx1",
@@ -731,7 +733,8 @@
      "level": "mittel"
     }
    ],
-   "dist": 21
+   "dist": 12,
+   "knownArtist": true
   },
   {
    "uri": "spotify:track:6INLpBxo9F5QMer04VXEnd",
@@ -765,7 +768,8 @@
      "level": "mittel"
     }
    ],
-   "dist": 36
+   "dist": 12,
+   "knownArtist": true
   },
   {
    "uri": "spotify:track:1FqDtznUaWJZRhIp7CYGjh",
@@ -799,7 +803,8 @@
      "level": "mittel"
     }
    ],
-   "dist": 10
+   "dist": 10,
+   "knownArtist": true
   },
   {
    "uri": "spotify:track:3stWWPN41byqp8loPdy92u",
@@ -833,7 +838,8 @@
      "level": "mittel"
     }
    ],
-   "dist": 36
+   "dist": 12,
+   "knownArtist": true
   },
   {
    "uri": "spotify:track:5u1P0ebpMxIVdALqIbyf0p",
@@ -867,7 +873,8 @@
      "level": "mittel"
     }
    ],
-   "dist": 46
+   "dist": 12,
+   "knownArtist": true
   },
   {
    "uri": "spotify:track:37y7iDayfwm3WXn5BiAoRk",
@@ -900,7 +907,8 @@
      "level": "mittel"
     }
    ],
-   "dist": 31
+   "dist": 12,
+   "knownArtist": true
   },
   {
    "uri": "spotify:track:2kSb3wYSOV996xA2NSmpck",
@@ -933,7 +941,8 @@
      "level": "mittel"
     }
    ],
-   "dist": 21
+   "dist": 12,
+   "knownArtist": true
   },
   {
    "uri": "spotify:track:0E0DRHf5PfMeor0ZCwB3oT",
@@ -967,7 +976,8 @@
      "level": "mittel"
     }
    ],
-   "dist": 21
+   "dist": 12,
+   "knownArtist": true
   },
   {
    "uri": "spotify:track:1dNVXjJxMvu8agaXXD80Q2",
@@ -1142,7 +1152,7 @@
    ],
    "dur": 178436,
    "why": "aus „Chill Groove“ von Mike Nordby – 5 % Überschneidung mit dir",
-   "wild": true,
+   "wild": false,
    "src": [
     "spotify:playlist:6oLzsCNByJoqoJZo0AiChe"
    ],
@@ -1165,7 +1175,8 @@
      "level": "mittel"
     }
    ],
-   "dist": 95
+   "dist": 12,
+   "knownArtist": true
   },
   {
    "uri": "spotify:track:5XcDorvZjj05UPeU4NY3nu",
